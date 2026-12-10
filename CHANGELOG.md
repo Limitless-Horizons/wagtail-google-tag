@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-09
+
+### Added
+
+- The package can be translated. `src/wagtail_google_tag/locale/` holds the message catalog, with `en` as the source, and the published package includes the compiled catalogs. No translations are included yet.
+
+### Fixed
+
+- `just makemessages` writes the package's strings to the package's own `locale/` folder.
+
 ## [0.4.1] - 2026-12-09
 
 ### Changed
@@ -92,7 +102,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Click events from `data-google-tag-event` and `data-google-tag-params`, and `contact_link_click` for email and phone links.
 - Support for Wagtail 7.4, 8.0 and 8.1.
 
-[Unreleased]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/Limitless-Horizons/wagtail-google-tag/compare/v0.2.3...v0.3.0

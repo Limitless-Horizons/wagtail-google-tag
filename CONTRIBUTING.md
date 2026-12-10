@@ -118,8 +118,8 @@ just compilemessages
 
 ## Releases
 
-The `main` branch is protected, so a release starts with a pull request.
+The `main` branch is protected, so the version is set in a pull request. When one change is the whole release, that is the change's own pull request, not a second one.
 
-1. In a pull request, update the version number in `pyproject.toml` and `src/wagtail_google_tag/__init__.py`, and move the [CHANGELOG](CHANGELOG.md) entries from Unreleased to the new version.
+1. In the pull request, update the version number in `pyproject.toml` and `src/wagtail_google_tag/__init__.py`, run `uv lock` so that `uv.lock` records it, and move the [CHANGELOG](CHANGELOG.md) entries from Unreleased to the new version, under a heading with the date.
 2. Once it's merged, create a GitHub release with a new tag for the version (for example `v0.1.1`) on `main`.
 3. Publishing the release runs the publish workflow, which tests and builds the package and uploads it to PyPI through trusted publishing.

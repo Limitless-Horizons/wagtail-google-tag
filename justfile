@@ -94,7 +94,8 @@ demo: migrate load_initial_data runserver
 makemessages *args:
     @# Pass any additional arguments to the `makemessages` command, e.g. `just messages -l=es`.
     @# default to `--all` if no arguments are provided.
-    uv run ./demo/manage.py makemessages {{ if args != "" { args } else { "--all" } }}
+    @# `--ignore demo` leaves the demo site's own strings out.
+    uv run ./demo/manage.py makemessages --ignore demo {{ if args != "" { args } else { "--all" } }}
 
 compilemessages:
     cd src && uv run ../demo/manage.py compilemessages
