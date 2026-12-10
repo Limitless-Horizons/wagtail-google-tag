@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The documentation is four files, one each for the tutorial, how-to guides, reference and explanation, in place of a folder of short pages for each. Every topic is now a section of its file; nothing was removed. Links to the old pages no longer work.
+
 ## [0.4.0] - 2026-11-15
 
 ### Added

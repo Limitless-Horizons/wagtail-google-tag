@@ -48,14 +48,13 @@ docs/                      # Documentation (see below)
 The README has the basics only: purpose, "Progress so far" (the list of key features, kept current), requirements, installation, and links. Everything else is in `docs/`, in the four kinds the Wagtail guidelines recommend:
 
 ```
-docs/tutorial/      # Learning by doing: from install to a first result
-docs/how-to/        # One task per page
-docs/reference/     # Settings, template tag, script API, HTML attributes, permissions
-docs/explanation/   # How it works and why
-docs/README.md      # The index of all of the above
+docs/tutorial.md      # Learning by doing: from install to a first result
+docs/how-to.md        # One task per section
+docs/reference.md     # Settings, template tag, script API, HTML attributes, permissions
+docs/explanation.md   # How it works and why
 ```
 
-A change that a site's developer or editor would notice updates the page it belongs to, `docs/README.md` if a page is added, and "Progress so far" if it's a key feature. Links from the README are full GitHub URLs, so they work on PyPI; links between pages in `docs/` are relative.
+A change that a site's developer or editor would notice updates the file it belongs to, the README's Documentation list if a section is added, and "Progress so far" if it's a key feature. Each of the four is one file; a topic is a section in it, not a file of its own. Links from the README are full GitHub URLs, so they work on PyPI; links between the files in `docs/` are relative.
 
 ## Guidelines
 

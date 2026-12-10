@@ -1,4 +1,4 @@
-# Getting started
+# Tutorial: getting started
 
 From installing the package to seeing your own visit in Google Analytics. You need a Wagtail site and a Google Analytics 4 property with a web data stream.
 
@@ -54,7 +54,7 @@ The tag's script is one of the package's static files. On a deployed site, run `
 1. Visit your site while signed out of Wagtail, or in a private window, and open a few pages.
 2. In Google Analytics, open **Reports → Realtime**. Your page views appear there, typically within a few minutes.
 
-Nothing there? See [Test your setup and troubleshoot](../how-to/test-and-troubleshoot.md).
+Nothing there? See [Test your setup and troubleshoot](how-to.md#test-your-setup-and-troubleshoot).
 
 ## Send your first event
 
@@ -72,6 +72,6 @@ Click it on your site, then select `select_content` in Realtime to see its param
 
 ## Next
 
-- Finish the setup on Google's side: [Set up Google Analytics](../how-to/set-up-google-analytics.md).
-- Decide who gets the tag and what it does before a visitor has chosen: [Who is tracked](../explanation/who-is-tracked.md) and [Consent](../explanation/consent.md).
-- If you have a consent banner: [Connect a consent banner](../how-to/connect-a-consent-banner.md).
+- Finish the setup on Google's side: [Set up Google Analytics](how-to.md#set-up-google-analytics).
+- Decide who gets the tag and what it does before a visitor has chosen: [Who is tracked](explanation.md#who-is-tracked) and [Consent](explanation.md#consent).
+- If you have a consent banner: [Connect a consent banner](how-to.md#connect-a-consent-banner).

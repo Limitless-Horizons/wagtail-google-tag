@@ -51,7 +51,7 @@ The `.gitignore` is an allowlist: it ignores everything at the top level of the 
 
 ## Writing documentation
 
-The README has the basics only. Everything else is in `docs/`, as a tutorial, how-to guides, reference and explanation, following the [Wagtail package guidelines](https://docs.wagtail.org/en/latest/packages/index.html). A change that a site's developer or editor would notice updates the page it belongs to; a new page is added to `docs/README.md`. Links from the README are full GitHub URLs, so they work on PyPI.
+The README has the basics only. Everything else is in `docs/`, in four files (`tutorial.md`, `how-to.md`, `reference.md` and `explanation.md`), following the [Wagtail package guidelines](https://docs.wagtail.org/en/latest/packages/index.html). A change that a site's developer or editor would notice updates the file it belongs to; a new topic is a section in one of the four files, and is added to the README's Documentation list. Links from the README are full GitHub URLs, so they work on PyPI.
 
 ## Writing tests
 
