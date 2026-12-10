@@ -40,7 +40,7 @@ dependencies = [
 Homepage = "https://github.com/Limitless-Horizons/wagtail-google-tag"
 Repository = "https://github.com/Limitless-Horizons/wagtail-google-tag"
 Changelog = "https://github.com/Limitless-Horizons/wagtail-google-tag/blob/main/CHANGELOG.md"
-Documentation = "https://github.com/Limitless-Horizons/wagtail-google-tag/blob/main/docs/README.md"
+Documentation = "https://github.com/Limitless-Horizons/wagtail-google-tag/tree/main/docs"
 Issues = "https://github.com/Limitless-Horizons/wagtail-google-tag/issues"
 # Add funding link if needed.
 # Funding = "https://github.com/Limitless-Horizons/wagtail-google-tag"
